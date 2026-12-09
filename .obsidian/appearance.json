@@ -3,5 +3,6 @@
   "theme": "moonstone",
   "interfaceFontFamily": "霞鹜文楷",
   "textFontFamily": "霞鹜文楷",
-  "nativeMenus": false
+  "nativeMenus": false,
+  "showRibbon": true
 }
